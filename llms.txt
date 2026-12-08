@@ -1,0 +1,9 @@
+# /Hashmanis Dental Care & Aesthetics (popularly known as Hashmani Eye Hospital)/
+
+Canonical Origin: https://haseeb-demo.github.io/hashmanis-dental-care-aesthetics-popularly-known-as-hashmani-eye-hospital
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/hashmanis-dental-care-aesthetics-popularly-known-as-hashmani-eye-hospital/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/hashmanis-dental-care-aesthetics-popularly-known-as-hashmani-eye-hospital/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/hashmanis-dental-care-aesthetics-popularly-known-as-hashmani-eye-hospital/robots.txt): Crawler rules and permissions.
